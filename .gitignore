@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+analysis_logs/
+engine/katago/
+*.log
+.DS_Store
